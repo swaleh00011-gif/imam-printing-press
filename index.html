@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imam Printing Press</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:15px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:60px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#ff0000;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:60px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#111;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.contact{
+    background:#111;
+    color:white;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.jpg" alt="Logo">
+<h2>Imam Printing Press</h2>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Imam Printing Press</h1>
+<p>Your Trusted Partner for All Printing Solutions</p>
+<a href="https://wa.me/918718870486" class="btn">WhatsApp Now</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<p>
+Imam Printing Press provides professional printing solutions
+for businesses, schools, offices and individuals.
+We specialize in Offset Printing, Digital Printing, Wedding Cards,
+Flex & Banner Printing, Visiting Cards, Books, Magazines and all
+related printing works.
+</p>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Offset Printing</h3>
+<p>High quality bulk printing solutions.</p>
+</div>
+
+<div class="card">
+<h3>Digital Printing</h3>
+<p>Fast and professional digital prints.</p>
+</div>
+
+<div class="card">
+<h3>Wedding Cards</h3>
+<p>Custom wedding invitation designs.</p>
+</div>
+
+<div class="card">
+<h3>Flex & Banner Printing</h3>
+<p>Large format flex and banner printing.</p>
+</div>
+
+<div class="card">
+<h3>Visiting Cards</h3>
+<p>Premium business card printing.</p>
+</div>
+
+<div class="card">
+<h3>Book & Magazine Printing</h3>
+<p>Professional publishing and printing services.</p>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<p><strong>Address:</strong><br>
+Old Bus Stand, Hokars Zone, Shop No. 07,<br>
+Ajaigarh, District Panna, MP - 488220
+</p>
+
+<p><strong>Phone / WhatsApp:</strong> +91 8718870486</p>
+
+<p><strong>Email:</strong> swaleh00011@gmail.com</p>
+
+</section>
+
+<footer>
+© 2026 Imam Printing Press. All Rights Reserved.
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/918718870486">
+WhatsApp
+</a>
+
+</body>
+</html>
